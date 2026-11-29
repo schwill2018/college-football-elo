@@ -13995,3 +13995,56 @@ season,game_type,week,game_id,gameday,home_team,away_team,home_team_name,away_te
 2026,REG,13,401866472,2026-11-27,2006,2084,Akron,Buffalo,Mid-American,Mid-American,fbs,fbs,0.2554371329730036,0,deployed
 2026,REG,13,401866473,2026-11-27,195,2649,Ohio,Toledo,Mid-American,Mid-American,fbs,fbs,0.5963366755114995,0,deployed
 2026,REG,13,401869930,2026-11-27,6,2026,South Alabama,App State,Sun Belt,Sun Belt,fbs,fbs,0.6455114493178195,1,deployed
+2026,REG,13,401856757,2026-11-28,333,2,Alabama,Auburn,SEC,SEC,fbs,fbs,0.8657137880294794,0,deployed
+2026,REG,13,401856758,2026-11-28,8,99,Arkansas,LSU,SEC,SEC,fbs,fbs,0.353521775624145,0,deployed
+2026,REG,13,401856760,2026-11-28,61,59,Georgia,Georgia Tech,SEC,ACC,fbs,fbs,0.9671087988632736,1,deployed
+2026,REG,13,401856761,2026-11-28,96,97,Kentucky,Louisville,SEC,ACC,fbs,fbs,0.3773603502813607,1,deployed
+2026,REG,13,401856763,2026-11-28,142,201,Missouri,Oklahoma,SEC,SEC,fbs,fbs,0.5539301811662511,0,deployed
+2026,REG,13,401856764,2026-11-28,228,2579,Clemson,South Carolina,ACC,SEC,fbs,fbs,0.6389526577232829,1,deployed
+2026,REG,13,401856765,2026-11-28,238,2633,Vanderbilt,Tennessee,SEC,SEC,fbs,fbs,0.26420811995172644,0,deployed
+2026,REG,13,401856873,2026-11-28,12,9,Arizona,Arizona State,Big 12,Big 12,fbs,fbs,0.7345912218165513,1,deployed
+2026,REG,13,401856874,2026-11-28,248,239,Houston,Baylor,Big 12,Big 12,fbs,fbs,0.6546695312707014,1,deployed
+2026,REG,13,401856875,2026-11-28,38,2116,Colorado,UCF,Big 12,Big 12,fbs,fbs,0.4983967595333989,1,deployed
+2026,REG,13,401856876,2026-11-28,252,2132,BYU,Cincinnati,Big 12,Big 12,fbs,fbs,0.8581882914071702,1,deployed
+2026,REG,13,401856877,2026-11-28,197,2305,Oklahoma State,Kansas,Big 12,Big 12,fbs,fbs,0.5997430609007051,1,deployed
+2026,REG,13,401856878,2026-11-28,66,2306,Iowa State,Kansas State,Big 12,Big 12,fbs,fbs,0.6620200894298038,1,deployed
+2026,REG,13,401858311,2026-11-28,2390,103,Miami,Boston College,ACC,ACC,fbs,fbs,0.9404480963068653,1,deployed
+2026,REG,13,401858312,2026-11-28,154,150,Wake Forest,Duke,ACC,ACC,fbs,fbs,0.7195736525657218,1,deployed
+2026,REG,13,401858313,2026-11-28,153,152,North Carolina,NC State,ACC,ACC,fbs,fbs,0.5630443453132316,1,deployed
+2026,REG,13,401858314,2026-11-28,183,87,Syracuse,Notre Dame,ACC,FBS Independents,fbs,fbs,0.07207514117284623,0,deployed
+2026,REG,13,401858315,2026-11-28,25,221,California,Pittsburgh,ACC,ACC,fbs,fbs,0.3365231664819855,1,deployed
+2026,REG,13,401858316,2026-11-28,24,2567,Stanford,SMU,ACC,ACC,fbs,fbs,0.37735560054817435,1,deployed
+2026,REG,13,401858317,2026-11-28,259,258,Virginia Tech,Virginia,ACC,ACC,fbs,fbs,0.47099848360664753,0,deployed
+2026,REG,13,401858537,2026-11-28,77,356,Northwestern,Illinois,Big Ten,Big Ten,fbs,fbs,0.5589888503154891,1,deployed
+2026,REG,13,401858538,2026-11-28,84,2509,Indiana,Purdue,Big Ten,Big Ten,fbs,fbs,0.9716394550174274,1,deployed
+2026,REG,13,401858539,2026-11-28,120,213,Maryland,Penn State,Big Ten,Big Ten,fbs,fbs,0.22776420539902203,0,deployed
+2026,REG,13,401858540,2026-11-28,194,130,Ohio State,Michigan,Big Ten,Big Ten,fbs,fbs,0.8170218869318563,1,deployed
+2026,REG,13,401858541,2026-11-28,2483,264,Oregon,Washington,Big Ten,Big Ten,fbs,fbs,0.7901084167317748,0,deployed
+2026,REG,13,401858542,2026-11-28,164,127,Rutgers,Michigan State,Big Ten,Big Ten,fbs,fbs,0.5455907950964061,0,deployed
+2026,REG,13,401858543,2026-11-28,26,30,UCLA,USC,Big Ten,Big Ten,fbs,fbs,0.48690491389155877,0,deployed
+2026,REG,13,401860926,2026-11-28,36,68,Colorado State,Boise State,Pac-12,Pac-12,fbs,fbs,0.10933303709016826,0,deployed
+2026,REG,13,401860927,2026-11-28,278,204,Fresno State,Oregon State,Pac-12,Pac-12,fbs,fbs,0.7171485095453718,0,deployed
+2026,REG,13,401860928,2026-11-28,328,326,Utah State,Texas State,Pac-12,Pac-12,fbs,fbs,0.3051620334217855,1,deployed
+2026,REG,13,401860929,2026-11-28,265,21,Washington State,San Diego State,Pac-12,Pac-12,fbs,fbs,0.48828280153685905,1,deployed
+2026,REG,13,401861969,2026-11-28,2751,41,Wyoming,UConn,Mountain West,FBS Independents,fbs,fbs,0.4385987036991135,0,deployed
+2026,REG,13,401862837,2026-11-28,151,2226,East Carolina,Florida Atlantic,American Athletic,American Athletic,fbs,fbs,0.7427857766713661,0,deployed
+2026,REG,13,401862839,2026-11-28,58,2655,South Florida,Tulane,American Athletic,American Athletic,fbs,fbs,0.5553759626837478,1,deployed
+2026,REG,13,401862841,2026-11-28,242,349,Rice,Army,American Athletic,American Athletic,fbs,fbs,0.24172959391524887,0,deployed
+2026,REG,13,401862842,2026-11-28,2429,2426,Charlotte,Navy,American Athletic,American Athletic,fbs,fbs,0.15384785145544008,0,deployed
+2026,REG,13,401862843,2026-11-28,249,5,North Texas,UAB,American Athletic,American Athletic,fbs,fbs,0.8000389704923588,1,deployed
+2026,REG,13,401864547,2026-11-28,62,16,Hawai'i,Sacramento State,Mountain West,Mid-American,fbs,fbs,0.7634563532713059,1,deployed
+2026,REG,13,401864548,2026-11-28,2439,2440,UNLV,Nevada,Mountain West,Mountain West,fbs,fbs,0.8264853646580989,1,deployed
+2026,REG,13,401864550,2026-11-28,2459,2638,Northern Illinois,UTEP,Mountain West,Mountain West,fbs,fbs,0.6376204798628856,1,deployed
+2026,REG,13,401866474,2026-11-28,2050,2117,Ball State,Central Michigan,Mid-American,Mid-American,fbs,fbs,0.3754436160628755,0,deployed
+2026,REG,13,401866475,2026-11-28,189,113,Bowling Green,Massachusetts,Mid-American,Mid-American,fbs,fbs,0.70057293630131,0,deployed
+2026,REG,13,401869939,2026-11-28,2032,2653,Arkansas State,Troy,Sun Belt,Sun Belt,fbs,fbs,0.6491238276549572,1,deployed
+2026,REG,13,401869947,2026-11-28,256,324,James Madison,Coastal Carolina,Sun Belt,Sun Belt,fbs,fbs,0.9016075155029514,1,deployed
+2026,REG,13,401869954,2026-11-28,290,2348,Georgia Southern,Louisiana Tech,Sun Belt,Sun Belt,fbs,fbs,0.6142037175084506,1,deployed
+2026,REG,13,401869959,2026-11-28,2247,309,Georgia State,Louisiana,Sun Belt,Sun Belt,fbs,fbs,0.38499549220740364,0,deployed
+2026,REG,13,401870804,2026-11-28,98,338,Western Kentucky,Kennesaw State,Conference USA,Conference USA,fbs,fbs,0.5532172617607127,0,deployed
+2026,REG,13,401871062,2026-11-28,48,55,Delaware,Jacksonville State,Conference USA,Conference USA,fbs,fbs,0.5168441959461223,0,deployed
+2026,REG,13,401871063,2026-11-28,2623,2335,Missouri State,Liberty,Conference USA,Conference USA,fbs,fbs,0.24248106692203286,0,deployed
+2026,REG,13,401871082,2026-11-28,2229,2534,Florida International,Sam Houston,Conference USA,Conference USA,fbs,fbs,0.807435309585904,1,deployed
+2026,REG,13,401871083,2026-11-28,2393,166,Middle Tennessee,New Mexico State,Conference USA,Conference USA,fbs,fbs,0.6324255837535151,1,deployed
+2026,REG,13,401871102,2026-11-28,2433,276,UL Monroe,Marshall,Sun Belt,Sun Belt,fbs,fbs,0.23433203630467805,0,deployed
+2026,REG,13,401871103,2026-11-28,295,2572,Old Dominion,Southern Miss,Sun Belt,Sun Belt,fbs,fbs,0.7585429771160959,0,deployed
