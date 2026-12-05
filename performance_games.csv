@@ -14048,3 +14048,8 @@ season,game_type,week,game_id,gameday,home_team,away_team,home_team_name,away_te
 2026,REG,13,401871083,2026-11-28,2393,166,Middle Tennessee,New Mexico State,Conference USA,Conference USA,fbs,fbs,0.6324255837535151,1,deployed
 2026,REG,13,401871102,2026-11-28,2433,276,UL Monroe,Marshall,Sun Belt,Sun Belt,fbs,fbs,0.23433203630467805,0,deployed
 2026,REG,13,401871103,2026-11-28,295,2572,Old Dominion,Southern Miss,Sun Belt,Sun Belt,fbs,fbs,0.7585429771160959,0,deployed
+2026,REG,14,401869533,2026-12-04,254,2641,Utah,Texas Tech,Big 12,Big 12,fbs,fbs,0.5676537306629856,1,deployed
+2026,REG,14,401869535,2026-12-04,2335,55,Liberty,Jacksonville State,Conference USA,Conference USA,fbs,fbs,0.6741994616706758,0,deployed
+2026,REG,14,401869542,2026-12-04,68,21,Boise State,San Diego State,Pac-12,Pac-12,fbs,fbs,0.8544486325151067,1,deployed
+2026,REG,14,401869546,2026-12-04,290,2348,Georgia Southern,Louisiana Tech,Sun Belt,Sun Belt,fbs,fbs,0.6896258000884596,1,deployed
+2026,REG,14,401874049,2026-12-04,167,2449,New Mexico,North Dakota State,Mountain West,Mountain West,fbs,fbs,0.6689168207601953,1,deployed
