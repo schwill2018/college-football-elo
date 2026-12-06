@@ -14053,3 +14053,8 @@ season,game_type,week,game_id,gameday,home_team,away_team,home_team_name,away_te
 2026,REG,14,401869542,2026-12-04,68,21,Boise State,San Diego State,Pac-12,Pac-12,fbs,fbs,0.8544486325151067,1,deployed
 2026,REG,14,401869546,2026-12-04,290,2348,Georgia Southern,Louisiana Tech,Sun Belt,Sun Belt,fbs,fbs,0.6896258000884596,1,deployed
 2026,REG,14,401874049,2026-12-04,167,2449,New Mexico,North Dakota State,Mountain West,Mountain West,fbs,fbs,0.6689168207601953,1,deployed
+2026,REG,14,401858318,2026-12-05,2390,154,Miami,Wake Forest,ACC,ACC,fbs,fbs,0.6533618848430494,0,deployed
+2026,REG,14,401869532,2026-12-05,2636,249,UTSA,North Texas,American Athletic,American Athletic,fbs,fbs,0.6610919393166145,1,deployed
+2026,REG,14,401869534,2026-12-05,84,26,Indiana,UCLA,Big Ten,Big Ten,fbs,fbs,0.8364858033007091,1,deployed
+2026,REG,14,401869536,2026-12-05,2084,2649,Buffalo,Toledo,Mid-American,Mid-American,fbs,fbs,0.35909756853357055,0,deployed
+2026,REG,14,401869545,2026-12-05,61,251,Georgia,Texas,SEC,SEC,fbs,fbs,0.6446741668647177,1,deployed
