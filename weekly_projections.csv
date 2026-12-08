@@ -1,2 +1,2 @@
 as_of_date,season,game_id,game_type,week,gameday,gametime,away_team,home_team,away_team_name,home_team_name,away_rank,home_rank,away_elo,home_elo,p_away,p_home,model_home_spread,outcome,prediction_source
-2026-12-07,2026,401862844,REG,15,2026-12-12,14:00:00,2426,349,Navy,Army,63,61,1118.9166646102,1122.5167703708319,0.49481921675744434,0.5051807832425557,-0.0,TBD,Recorded pregame
+2026-12-08,2026,401862844,REG,15,2026-12-12,14:00:00,2426,349,Navy,Army,63,61,1118.9166646102,1122.5167703708319,0.49481921675744434,0.5051807832425557,-0.0,TBD,Recorded pregame
