@@ -14060,3 +14060,4 @@ season,game_type,week,game_id,gameday,home_team,away_team,home_team_name,away_te
 2026,REG,14,401869545,2026-12-05,61,251,Georgia,Texas,SEC,SEC,fbs,fbs,0.6446741668647177,1,deployed
 2026,REG,15,401862844,2026-12-12,349,2426,Army,Navy,American Athletic,American Athletic,fbs,fbs,0.5051807832425557,1,deployed
 2026,POST,1,401874403,2026-12-15,202,338,Tulsa,Kennesaw State,American Athletic,Conference USA,fbs,fbs,0.529164524347077,1,deployed
+2026,POST,1,401874404,2026-12-15,249,2084,North Texas,Buffalo,American Athletic,Mid-American,fbs,fbs,0.6502011000480565,1,deployed
