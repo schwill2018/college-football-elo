@@ -14062,3 +14062,6 @@ season,game_type,week,game_id,gameday,home_team,away_team,home_team_name,away_te
 2026,POST,1,401874403,2026-12-15,202,338,Tulsa,Kennesaw State,American Athletic,Conference USA,fbs,fbs,0.529164524347077,1,deployed
 2026,POST,1,401874404,2026-12-15,249,2084,North Texas,Buffalo,American Athletic,Mid-American,fbs,fbs,0.6502011000480565,1,deployed
 2026,POST,1,401932016,2026-12-16,278,6,Fresno State,South Alabama,Pac-12,Sun Belt,fbs,fbs,0.5396993350234506,1,deployed
+2026,POST,1,401874295,2026-12-18,252,84,BYU,Indiana,Big 12,Big Ten,fbs,fbs,0.4030261996520729,1,deployed
+2026,POST,1,401874405,2026-12-18,2226,41,Florida Atlantic,UConn,American Athletic,FBS Independents,fbs,fbs,0.5435213086282025,0,deployed
+2026,POST,1,401874406,2026-12-18,333,2132,Alabama,Cincinnati,SEC,Big 12,fbs,fbs,0.8446480236035285,1,deployed
