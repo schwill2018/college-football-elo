@@ -1,1 +1,3 @@
 as_of_date,game_id,game_type,week,gameday,gametime,away_team,home_team,away_team_name,home_team_name,away_rank,home_rank,away_elo,home_elo,p_away,p_home,elo_home_margin,model_home_spread
+2026-12-21,401874407,POST,1,2026-12-21,10:00:00,2026,2393,App State,Middle Tennessee,107,120,973.509977515874,895.3624817379783,0.6106043177850515,0.3893956822149485,-4.6296308376334405,4.5
+2026-12-21,401874408,POST,1,2026-12-21,13:30:00,2711,326,Western Michigan,Texas State,62,52,1120.284510677787,1155.9296772461087,0.4488817086757345,0.5511182913242655,2.111698663080642,-2.0
