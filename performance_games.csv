@@ -14073,3 +14073,7 @@ season,game_type,week,game_id,gameday,home_team,away_team,home_team_name,away_te
 2026,POST,1,401874409,2026-12-22,193,48,Miami (OH),Delaware,Mid-American,Conference USA,fbs,fbs,0.6567709965640242,1,deployed
 2026,POST,1,401874410,2026-12-22,290,2649,Georgia Southern,Toledo,Sun Belt,Mid-American,fbs,fbs,0.5685382674413377,1,deployed
 2026,POST,1,401874411,2026-12-22,264,9,Washington,Arizona State,Big Ten,Big 12,fbs,fbs,0.7034376841162792,1,deployed
+2026,POST,1,401874412,2026-12-23,55,309,Jacksonville State,Louisiana,Conference USA,Sun Belt,fbs,fbs,0.550694729752518,0,deployed
+2026,POST,1,401874413,2026-12-23,2005,2636,Air Force,UTSA,Mountain West,American Athletic,fbs,fbs,0.31380254868644164,1,deployed
+2026,POST,1,401874414,2026-12-23,167,2335,New Mexico,Liberty,Mountain West,Conference USA,fbs,fbs,0.5756425793179264,1,deployed
+2026,POST,1,401915245,2026-12-23,204,24,Oregon State,Stanford,Pac-12,ACC,fbs,fbs,0.47765090741759586,0,deployed
