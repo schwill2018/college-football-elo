@@ -14077,3 +14077,5 @@ season,game_type,week,game_id,gameday,home_team,away_team,home_team_name,away_te
 2026,POST,1,401874413,2026-12-23,2005,2636,Air Force,UTSA,Mountain West,American Athletic,fbs,fbs,0.31380254868644164,1,deployed
 2026,POST,1,401874414,2026-12-23,167,2335,New Mexico,Liberty,Mountain West,Conference USA,fbs,fbs,0.5756425793179264,1,deployed
 2026,POST,1,401915245,2026-12-23,204,24,Oregon State,Stanford,Pac-12,ACC,fbs,fbs,0.47765090741759586,0,deployed
+2026,POST,1,401874415,2026-12-24,2655,2751,Tulane,Wyoming,American Athletic,Mountain West,fbs,fbs,0.6297557382382641,0,deployed
+2026,POST,1,401874416,2026-12-24,2439,21,UNLV,San Diego State,Mountain West,Pac-12,fbs,fbs,0.6616244805256795,1,deployed
