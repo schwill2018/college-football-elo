@@ -14079,3 +14079,8 @@ season,game_type,week,game_id,gameday,home_team,away_team,home_team_name,away_te
 2026,POST,1,401915245,2026-12-23,204,24,Oregon State,Stanford,Pac-12,ACC,fbs,fbs,0.47765090741759586,0,deployed
 2026,POST,1,401874415,2026-12-24,2655,2751,Tulane,Wyoming,American Athletic,Mountain West,fbs,fbs,0.6297557382382641,0,deployed
 2026,POST,1,401874416,2026-12-24,2439,21,UNLV,San Diego State,Mountain West,Pac-12,fbs,fbs,0.6616244805256795,1,deployed
+2026,POST,1,401874417,2026-12-26,77,258,Northwestern,Virginia,Big Ten,ACC,fbs,fbs,0.5113814574762838,1,deployed
+2026,POST,1,401874418,2026-12-26,221,256,Pittsburgh,James Madison,ACC,Sun Belt,fbs,fbs,0.23589044619562188,0,deployed
+2026,POST,1,401874419,2026-12-26,153,356,North Carolina,Illinois,ACC,Big Ten,fbs,fbs,0.45729040714044145,0,deployed
+2026,POST,1,401874420,2026-12-26,2117,276,Central Michigan,Marshall,Mid-American,Sun Belt,fbs,fbs,0.3962188150967317,0,deployed
+2026,POST,1,401874422,2026-12-26,2116,135,UCF,Minnesota,Big 12,Big Ten,fbs,fbs,0.396056024153598,1,deployed
