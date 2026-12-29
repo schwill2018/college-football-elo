@@ -14084,3 +14084,5 @@ season,game_type,week,game_id,gameday,home_team,away_team,home_team_name,away_te
 2026,POST,1,401874419,2026-12-26,153,356,North Carolina,Illinois,ACC,Big Ten,fbs,fbs,0.45729040714044145,0,deployed
 2026,POST,1,401874420,2026-12-26,2117,276,Central Michigan,Marshall,Mid-American,Sun Belt,fbs,fbs,0.3962188150967317,0,deployed
 2026,POST,1,401874422,2026-12-26,2116,135,UCF,Minnesota,Big 12,Big Ten,fbs,fbs,0.396056024153598,1,deployed
+2026,POST,1,401874423,2026-12-28,259,349,Virginia Tech,Army,ACC,American Athletic,fbs,fbs,0.34879185026036397,0,deployed
+2026,POST,1,401915453,2026-12-28,12,150,Arizona,Duke,Big 12,ACC,fbs,fbs,0.6247665527672781,1,deployed
