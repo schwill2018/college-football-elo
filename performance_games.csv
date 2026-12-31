@@ -14089,3 +14089,6 @@ season,game_type,week,game_id,gameday,home_team,away_team,home_team_name,away_te
 2026,POST,1,401874424,2026-12-29,2579,151,South Carolina,East Carolina,SEC,American Athletic,fbs,fbs,0.6160809896829114,1,deployed
 2026,POST,1,401874425,2026-12-29,228,197,Clemson,Oklahoma State,ACC,Big 12,fbs,fbs,0.6840008395657615,0,deployed
 2026,POST,1,401874426,2026-12-29,2483,248,Oregon,Houston,Big Ten,Big 12,fbs,fbs,0.761724326123143,1,deployed
+2026,POST,1,401874299,2026-12-30,254,2390,Utah,Miami,Big 12,ACC,fbs,fbs,0.5207926824525086,1,deployed
+2026,POST,1,401874427,2026-12-30,2,97,Auburn,Louisville,SEC,ACC,fbs,fbs,0.40506844144395227,1,deployed
+2026,POST,1,401874428,2026-12-30,96,213,Kentucky,Penn State,SEC,Big Ten,fbs,fbs,0.3738304997943493,0,deployed
